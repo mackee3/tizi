@@ -24,13 +24,13 @@
 
 | 使用需求 | 可以先看 | 入门方案 | 选择前要注意 |
 | --- | --- | --- | --- |
-| 想用最低月付先试 | [Edge（边缘节点）](https://aff.kitdude.com/bianyuan) | ¥15/月，50 GB/月 | 属于小流量体验包，先确认常用节点是否适合本地网络 |
-| 想买低价轻量年付 | [寰宇云](https://aff.kitdude.com/huanyu) | ¥79/年，60 GB/月 | 虚拟商品不退款，建议先用月付验证 |
-| 每月约 100–150 GB | [光年梯](https://aff.kitdude.com/guangnian) / [飞猪云](https://aff.kitdude.com/feizhu) | ¥18/月 110 GB；¥20/月 120 GB | 光年梯不退款；飞猪云退款规则需下单前确认 |
-| 多设备、不想计算在线数 | [寰宇云](https://aff.kitdude.com/huanyu) / [全球云](https://aff.kitdude.com/quanqiu) | ¥18/月 150 GB；¥20/月 120 GB | “不限设备”不等于无限并发或保证每台设备速度 |
-| 每月 400–700 GB | [扬帆云](https://aff.kitdude.com/yangfan) / [优信云](https://aff.kitdude.com/youxin) | ¥39.99/月 400 GB；¥49.99/月 700 GB | 不同等级可用节点和设备数不同 |
-| 需要 1 TB 左右大流量 | [灯塔 CLOUD](https://aff.kitdude.com/dengta) / [扬帆云](https://aff.kitdude.com/yangfan) | ¥199.99/季，1,000 GB/月；¥88.99/月，1.2 TB/月 | 灯塔三个月起购；不要只按总流量判断线路质量 |
-| 想要不限时流量作备用 | [寰宇云](https://aff.kitdude.com/huanyu) / [优信云](https://aff.kitdude.com/youxin) | ¥158/1,000 GB；¥188.88/600 GB | “不限时”通常是用完为止，不会每月重置 |
+| 想用最低月付先试 | [Edge（边缘节点）](https://aff.kitdude.com/bianyuan?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) | ¥15/月，50 GB/月 | 属于小流量体验包，先确认常用节点是否适合本地网络 |
+| 想买低价轻量年付 | [寰宇云](https://aff.kitdude.com/huanyu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) | ¥79/年，60 GB/月 | 虚拟商品不退款，建议先用月付验证 |
+| 每月约 100–150 GB | [光年梯](https://aff.kitdude.com/guangnian?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) / [飞猪云](https://aff.kitdude.com/feizhu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) | ¥18/月 110 GB；¥20/月 120 GB | 光年梯不退款；飞猪云退款规则需下单前确认 |
+| 多设备、不想计算在线数 | [寰宇云](https://aff.kitdude.com/huanyu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) / [全球云](https://aff.kitdude.com/quanqiu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) | ¥18/月 150 GB；¥20/月 120 GB | “不限设备”不等于无限并发或保证每台设备速度 |
+| 每月 400–700 GB | [扬帆云](https://aff.kitdude.com/yangfan?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) / [优信云](https://aff.kitdude.com/youxin?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) | ¥39.99/月 400 GB；¥49.99/月 700 GB | 不同等级可用节点和设备数不同 |
+| 需要 1 TB 左右大流量 | [灯塔 CLOUD](https://aff.kitdude.com/dengta?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) / [扬帆云](https://aff.kitdude.com/yangfan?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) | ¥199.99/季，1,000 GB/月；¥88.99/月，1.2 TB/月 | 灯塔三个月起购；不要只按总流量判断线路质量 |
+| 想要不限时流量作备用 | [寰宇云](https://aff.kitdude.com/huanyu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) / [优信云](https://aff.kitdude.com/youxin?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) | ¥158/1,000 GB；¥188.88/600 GB | “不限时”通常是用完为止，不会每月重置 |
 
 如果你只想选一个日常主力：先从 **月付、小额、流量够用** 的方案开始。参数再漂亮，也不能替代你在自己的宽带和手机网络下测试。
 
@@ -87,21 +87,21 @@
 
 | 服务商 | 低门槛方案 | 流量/设备信息 | 线路与特点 | 购买入口 |
 | --- | --- | --- | --- | --- |
-| Edge（边缘节点） | ¥15/月 | 50 GB/月；设备不限 | 全 IPLC、1x 倍率、原生 IP、AI/流媒体解锁 | [进入](https://aff.kitdude.com/bianyuan) |
-| 寰宇云 | ¥79/年；或 ¥18/月 | 60 GB/月；或 150 GB/月；设备不限 | 原生 IP、晚高峰不降速、AI/流媒体 | [进入](https://aff.kitdude.com/huanyu) |
-| 飞猪云（飞天猪） | ¥84/年；或 ¥20/月 | 50 GB/月；或 120 GB/月；设备不限 | 原生 IP、1x 倍率、AI/流媒体 | [进入](https://aff.kitdude.com/feizhu) |
-| 光年梯 | ¥89/年；或 ¥18/月 | 50 GB/月；或 110 GB/月；客户端不限 | IPLC、原生 IP、AI/流媒体 | [进入](https://aff.kitdude.com/guangnian) |
-| 大哥云 | ¥88/年；或 ¥19.90/月 | 15 GB/月；或 100 GB/月 | Trojan；500 Mbps 起 | [进入](https://aff.kitdude.com/dage) |
-| 全球云 | ¥99/年；或 ¥20/月 | 59 GB/月；或 120 GB/月；设备不限 | BGP 优化、1x 倍率、AI/流媒体 | [进入](https://aff.kitdude.com/quanqiu) |
-| 扬帆云 | ¥19.99/月 | 100 GB/月；2 台设备 | 200 Mbps；等级套餐；部分 IEPL | [进入](https://aff.kitdude.com/yangfan) |
-| 优信云 | ¥19.99/月 | 100 GB/月；2 台设备 | 全球节点、流媒体；高等级含 IPLC | [进入](https://aff.kitdude.com/youxin) |
-| 可可云 | ¥20/月 | 100 GB/月；2 台设备 | IEPL、AI/流媒体、多平台 | [进入](https://aff.kitdude.com/keke) |
-| DOVE 加速器 | ¥21.99/月 | 100 GB/月；1 台在线设备 | 多地区节点、流媒体和 AI | [进入](https://aff.kitdude.com/dove) |
-| 灯塔 CLOUD | ¥69.99/季 | 80 GB/月；本人设备不限 | 三线 IEPL、流媒体、在线客服 | [进入](https://aff.kitdude.com/dengta) |
-| 老猫云 | ¥45/季 | 50 GB/月；100 Mbps | IEPL、流媒体、UDP 转发 | [进入](https://aff.kitdude.com/laomao) |
-| 尔湾云 | ¥24.99/月 | 100 GB/30 天；2 台设备；50 Mbps | 多周期套餐、客服响应 | [进入](https://aff.kitdude.com/erwan) |
-| 疾风云（JFCLOUD） | ¥24.99/月 | 100 GB/月；3 个在线客户端；60 Mbps | Clash/SSR/V2Ray、IPLC、流媒体 | [进入](https://aff.kitdude.com/jifeng) |
-| BoostNet | ¥200/年；或 ¥49/月 | 20 GB/月；或 200 GB/月；5 台设备 | 专线出国、流媒体和 AI、一键客户端 | [进入](https://aff.kitdude.com/boostnet) |
+| Edge（边缘节点） | ¥15/月 | 50 GB/月；设备不限 | 全 IPLC、1x 倍率、原生 IP、AI/流媒体解锁 | [进入](https://aff.kitdude.com/bianyuan?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 寰宇云 | ¥79/年；或 ¥18/月 | 60 GB/月；或 150 GB/月；设备不限 | 原生 IP、晚高峰不降速、AI/流媒体 | [进入](https://aff.kitdude.com/huanyu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 飞猪云（飞天猪） | ¥84/年；或 ¥20/月 | 50 GB/月；或 120 GB/月；设备不限 | 原生 IP、1x 倍率、AI/流媒体 | [进入](https://aff.kitdude.com/feizhu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 光年梯 | ¥89/年；或 ¥18/月 | 50 GB/月；或 110 GB/月；客户端不限 | IPLC、原生 IP、AI/流媒体 | [进入](https://aff.kitdude.com/guangnian?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 大哥云 | ¥88/年；或 ¥19.90/月 | 15 GB/月；或 100 GB/月 | Trojan；500 Mbps 起 | [进入](https://aff.kitdude.com/dage?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 全球云 | ¥99/年；或 ¥20/月 | 59 GB/月；或 120 GB/月；设备不限 | BGP 优化、1x 倍率、AI/流媒体 | [进入](https://aff.kitdude.com/quanqiu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 扬帆云 | ¥19.99/月 | 100 GB/月；2 台设备 | 200 Mbps；等级套餐；部分 IEPL | [进入](https://aff.kitdude.com/yangfan?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 优信云 | ¥19.99/月 | 100 GB/月；2 台设备 | 全球节点、流媒体；高等级含 IPLC | [进入](https://aff.kitdude.com/youxin?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 可可云 | ¥20/月 | 100 GB/月；2 台设备 | IEPL、AI/流媒体、多平台 | [进入](https://aff.kitdude.com/keke?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| DOVE 加速器 | ¥21.99/月 | 100 GB/月；1 台在线设备 | 多地区节点、流媒体和 AI | [进入](https://aff.kitdude.com/dove?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 灯塔 CLOUD | ¥69.99/季 | 80 GB/月；本人设备不限 | 三线 IEPL、流媒体、在线客服 | [进入](https://aff.kitdude.com/dengta?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 老猫云 | ¥45/季 | 50 GB/月；100 Mbps | IEPL、流媒体、UDP 转发 | [进入](https://aff.kitdude.com/laomao?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 尔湾云 | ¥24.99/月 | 100 GB/30 天；2 台设备；50 Mbps | 多周期套餐、客服响应 | [进入](https://aff.kitdude.com/erwan?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| 疾风云（JFCLOUD） | ¥24.99/月 | 100 GB/月；3 个在线客户端；60 Mbps | Clash/SSR/V2Ray、IPLC、流媒体 | [进入](https://aff.kitdude.com/jifeng?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
+| BoostNet | ¥200/年；或 ¥49/月 | 20 GB/月；或 200 GB/月；5 台设备 | 专线出国、流媒体和 AI、一键客户端 | [进入](https://aff.kitdude.com/boostnet?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline) |
 
 > 线路、解锁和速度会随节点、本地网络及使用时段变化。第一次购买优先选择月付或小额套餐。
 
@@ -109,7 +109,7 @@
 
 ### Edge：适合先用低价月付确认本地连接
 
-[Edge（边缘节点）购买入口](https://aff.kitdude.com/bianyuan)
+[Edge（边缘节点）购买入口](https://aff.kitdude.com/bianyuan?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)
 
 - 限时体验月付小包：¥15/月，50 GB。
 - 常规标准套餐：¥25/月起，120 GB/月。
@@ -122,7 +122,7 @@
 
 ### 寰宇云：轻量年付、月付和不限时方案都比较齐
 
-[寰宇云购买入口](https://aff.kitdude.com/huanyu)
+[寰宇云购买入口](https://aff.kitdude.com/huanyu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)
 
 - 限定年付小包：¥79/年，60 GB/月。
 - 卫星：¥18/月，150 GB/月。
@@ -136,7 +136,7 @@
 
 ### 光年梯：100 GB 左右月付与轻量年付的组合
 
-[光年梯购买入口](https://aff.kitdude.com/guangnian)
+[光年梯购买入口](https://aff.kitdude.com/guangnian?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)
 
 - 年付限时套餐：¥89/年，50 GB/月。
 - 入门版：¥18/月，110 GB/月。
@@ -150,7 +150,7 @@
 
 ### 飞猪云：年付轻量与 120 GB 月付起步
 
-[飞猪云购买入口](https://aff.kitdude.com/feizhu)
+[飞猪云购买入口](https://aff.kitdude.com/feizhu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)
 
 - Fliggy 轻量套餐：¥84/年，50 GB/月。
 - VIP1：¥20/月，120 GB/月。
@@ -164,7 +164,7 @@
 
 ### 扬帆云：套餐梯度和设备上限写得比较清楚
 
-[扬帆云购买入口](https://aff.kitdude.com/yangfan)
+[扬帆云购买入口](https://aff.kitdude.com/yangfan?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)
 
 | 套餐 | 月付 | 流量/月 | 设备 | 标称速率 |
 | --- | ---: | ---: | ---: | --- |
@@ -180,7 +180,7 @@
 
 ### 优信云：周期套餐外还有 600 GB 不限时包
 
-[优信云购买入口](https://aff.kitdude.com/youxin)
+[优信云购买入口](https://aff.kitdude.com/youxin?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)
 
 - LV1：¥19.99/月，100 GB，2 台设备，200 Mbps。
 - LV2：¥29.99/月，200 GB，3 台设备，500 Mbps。
@@ -194,7 +194,7 @@
 
 ### 全球云：月付、大流量和不限时包覆盖较完整
 
-[全球云购买入口](https://aff.kitdude.com/quanqiu)
+[全球云购买入口](https://aff.kitdude.com/quanqiu?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)
 
 - 轻量版：¥99/年，59 GB/月。
 - BGP 入门：¥20/月，120 GB/月。
@@ -211,35 +211,35 @@
 
 ### 灯塔 CLOUD
 
-[购买入口](https://aff.kitdude.com/dengta)｜¥69.99/季起，80 GB/月；Pro 为 ¥119.99/季、400 GB/月；Ultra 为 ¥199.99/季、1,000 GB/月。本人设备不限，适合不介意三个月起购的用户。
+[购买入口](https://aff.kitdude.com/dengta?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)｜¥69.99/季起，80 GB/月；Pro 为 ¥119.99/季、400 GB/月；Ultra 为 ¥199.99/季、1,000 GB/月。本人设备不限，适合不介意三个月起购的用户。
 
 ### 可可云
 
-[购买入口](https://aff.kitdude.com/keke)｜¥20/月 100 GB、2 台设备；¥40/月 300 GB、4 台设备；另有 ¥199/年 588 GB 年度总流量。不退款，续费只增加时长、不叠加流量。
+[购买入口](https://aff.kitdude.com/keke?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)｜¥20/月 100 GB、2 台设备；¥40/月 300 GB、4 台设备；另有 ¥199/年 588 GB 年度总流量。不退款，续费只增加时长、不叠加流量。
 
 ### 大哥云
 
-[购买入口](https://aff.kitdude.com/dage)｜¥19.90/月 100 GB，或 ¥88/年 15 GB/月。新疆地区不可用、不支持原路退款；适合用量很小的年付用户或需要 100–150 GB 月付的用户。
+[购买入口](https://aff.kitdude.com/dage?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)｜¥19.90/月 100 GB，或 ¥88/年 15 GB/月。新疆地区不可用、不支持原路退款；适合用量很小的年付用户或需要 100–150 GB 月付的用户。
 
 ### 老猫云
 
-[购买入口](https://aff.kitdude.com/laomao)｜季付 ¥45 起，50 GB/月、100 Mbps；更高套餐覆盖 100–500 GB/月。适合接受季付、每月流量需求不高的用户，购买前确认入口和当前套餐是否可用。
+[购买入口](https://aff.kitdude.com/laomao?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)｜季付 ¥45 起，50 GB/月、100 Mbps；更高套餐覆盖 100–500 GB/月。适合接受季付、每月流量需求不高的用户，购买前确认入口和当前套餐是否可用。
 
 ### 尔湾云
 
-[购买入口](https://aff.kitdude.com/erwan)｜基础版 ¥24.99/30 天、100 GB、2 台设备、50 Mbps。支持多周期购买，对应流量是整个周期的总量，到期清零；直接购买新套餐可能替换旧套餐。
+[购买入口](https://aff.kitdude.com/erwan?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)｜基础版 ¥24.99/30 天、100 GB、2 台设备、50 Mbps。支持多周期购买，对应流量是整个周期的总量，到期清零；直接购买新套餐可能替换旧套餐。
 
 ### 疾风云（JFCLOUD）
 
-[购买入口](https://aff.kitdude.com/jifeng)｜基础版 ¥24.99/月、100 GB、3 个在线客户端、60 Mbps；更高等级到 1,200 GB/月。支持 Clash、SSR、V2Ray，并提供国内中转、IPLC 和流媒体节点。
+[购买入口](https://aff.kitdude.com/jifeng?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)｜基础版 ¥24.99/月、100 GB、3 个在线客户端、60 Mbps；更高等级到 1,200 GB/月。支持 Clash、SSR、V2Ray，并提供国内中转、IPLC 和流媒体节点。
 
 ### DOVE 加速器
 
-[购买入口](https://aff.kitdude.com/dove)｜标准服务 ¥21.99/月、100 GB、1 台在线设备；高级服务 ¥39.99/月、300 GB、2 台在线设备。需要更多设备时要把新增在线数成本一起计算。
+[购买入口](https://aff.kitdude.com/dove?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)｜标准服务 ¥21.99/月、100 GB、1 台在线设备；高级服务 ¥39.99/月、300 GB、2 台在线设备。需要更多设备时要把新增在线数成本一起计算。
 
 ### BoostNet
 
-[购买入口](https://aff.kitdude.com/boostnet)｜轻量方案 ¥200/年、20 GB/月；常用月付从 ¥49/月、200 GB 起。禁止 BT/P2P/PT、不提供退款，也不保证游戏体验，更适合明确知道自己用途的用户。
+[购买入口](https://aff.kitdude.com/boostnet?utm_source=github.com%2Fmackee3%2Ftizi&utm_content=article_inline)｜轻量方案 ¥200/年、20 GB/月；常用月付从 ¥49/月、200 GB 起。禁止 BT/P2P/PT、不提供退款，也不保证游戏体验，更适合明确知道自己用途的用户。
 
 ## 免费梯子靠谱吗
 

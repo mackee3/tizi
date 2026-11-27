@@ -55,11 +55,11 @@
 
 | 需求 | 方案示例 | 参考价格 | 注意事项 |
 | --- | --- | ---: | --- |
-| 小额月付测试 | [Edge](https://aff.kitdude.com/bianyuan) | ¥15/月，50 GB | 先确认常用节点是否适合本地网络 |
-| 约 100 GB 月付 | [光年梯](https://aff.kitdude.com/guangnian) | ¥18/月，110 GB | 不退款 |
-| 多设备轻量月付 | [寰宇云](https://aff.kitdude.com/huanyu) | ¥18/月，150 GB | 不退款 |
-| 小流量年付 | [飞猪云](https://aff.kitdude.com/feizhu) | ¥84/年，50 GB/月 | 先确认本地可用性和退款规则 |
-| 不限时备用 | [寰宇云](https://aff.kitdude.com/huanyu) | ¥158/1,000 GB | 用完为止，不会每月新增 1,000 GB |
+| 小额月付测试 | [Edge](https://aff.kitdude.com/bianyuan?utm_source=github.com%2Fmackee3%2Ftizi%2Fblob%2Fmain%2Fdocs%2Fmianfei-tizi.md&utm_content=article_inline) | ¥15/月，50 GB | 先确认常用节点是否适合本地网络 |
+| 约 100 GB 月付 | [光年梯](https://aff.kitdude.com/guangnian?utm_source=github.com%2Fmackee3%2Ftizi%2Fblob%2Fmain%2Fdocs%2Fmianfei-tizi.md&utm_content=article_inline) | ¥18/月，110 GB | 不退款 |
+| 多设备轻量月付 | [寰宇云](https://aff.kitdude.com/huanyu?utm_source=github.com%2Fmackee3%2Ftizi%2Fblob%2Fmain%2Fdocs%2Fmianfei-tizi.md&utm_content=article_inline) | ¥18/月，150 GB | 不退款 |
+| 小流量年付 | [飞猪云](https://aff.kitdude.com/feizhu?utm_source=github.com%2Fmackee3%2Ftizi%2Fblob%2Fmain%2Fdocs%2Fmianfei-tizi.md&utm_content=article_inline) | ¥84/年，50 GB/月 | 先确认本地可用性和退款规则 |
+| 不限时备用 | [寰宇云](https://aff.kitdude.com/huanyu?utm_source=github.com%2Fmackee3%2Ftizi%2Fblob%2Fmain%2Fdocs%2Fmianfei-tizi.md&utm_content=article_inline) | ¥158/1,000 GB | 用完为止，不会每月新增 1,000 GB |
 
 如果从未用过某家服务，不要因为年付便宜就跳过月付测试。低价年付承担的是更长的运营变化风险。
 
